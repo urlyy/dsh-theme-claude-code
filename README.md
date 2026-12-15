@@ -23,3 +23,7 @@ git clone https://github.com/urlyy/dsh-theme-claude-code.git
 ## 许可
 
 [MIT](LICENSE) · 点阵动画改编自 [corner-dots](https://github.com/sentacraft/corner-dots)，详见[第三方许可](THIRD-PARTY-NOTICES.md)。
+
+## 字体
+
+插件内嵌 WOFF2 字体，运行时无需联网。界面使用 DM Sans 和 Noto Sans SC，回复正文使用 Source Serif 4 和 Noto Serif SC，代码与输入区使用 IBM Plex Mono，中文回退到内嵌的 Noto Sans SC。字体为开源近似方案。见[排版示例](type-preview.png)和[字体许可](font-licenses/)。

@@ -28,7 +28,8 @@
     "icon.svg",
     "README.md",
     "LICENSE",
-    "THIRD-PARTY-NOTICES.md"
+    "THIRD-PARTY-NOTICES.md",
+    "font-licenses/"
   ],
   "scripts": {
     "check": "node --check client.js"
