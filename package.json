@@ -1,24 +1,24 @@
 {
   "name": "dsh-theme-claude-code",
   "version": "1.1.0",
-  "description": "Claude-flavored theme for DeepSeek Harness: daylight paper by default, one-click night mode, terracotta accent, Claude brand marks, corner-dots indicator, and a fake subscription UI.",
-  "icon": "assets/icon-app.svg",
+  "description": "Warm paper and charcoal theme for DeepSeek Harness with a terminal prompt and animated status dots.",
+  "icon": "icon.svg",
   "author": "byok123g-debug",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/byok123g-debug/dsh-theme-claude-code.git"
+    "url": "git+https://github.com/urlyy/dsh-theme-claude-code.git"
   },
-  "homepage": "https://github.com/byok123g-debug/dsh-theme-claude-code#readme",
+  "homepage": "https://github.com/urlyy/dsh-theme-claude-code#readme",
   "bugs": {
-    "url": "https://github.com/byok123g-debug/dsh-theme-claude-code/issues"
+    "url": "https://github.com/urlyy/dsh-theme-claude-code/issues"
   },
   "type": "module",
   "exports": {
     ".": "./index.js",
     "./client": "./client.js",
     "./cordis.patch.yml": "./cordis.patch.yml",
-    "./icon": "./assets/icon-app.svg",
+    "./icon": "./icon.svg",
     "./package.json": "./package.json"
   },
   "files": [
@@ -28,8 +28,7 @@
     "icon.svg",
     "README.md",
     "LICENSE",
-    "THIRD-PARTY-NOTICES.md",
-    "assets/"
+    "THIRD-PARTY-NOTICES.md"
   ],
   "scripts": {
     "check": "node --check client.js"
